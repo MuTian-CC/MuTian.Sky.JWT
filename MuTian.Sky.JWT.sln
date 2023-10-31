@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34024.191
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.JWT", "MuTian.Sky.JWT.csproj", "{24E62850-B2E8-47CE-84F3-623048583D04}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.JWT", "MuTian.Sky.JWT\MuTian.Sky.JWT.csproj", "{F3ACAFCD-0499-446C-8749-403CABD0BC1C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.JWT.Test", "MuTian.Sky.JWT.Test\MuTian.Sky.JWT.Test.csproj", "{324E1D09-D9D9-4ECE-B8CF-C049C245AB4B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +13,14 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{24E62850-B2E8-47CE-84F3-623048583D04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{24E62850-B2E8-47CE-84F3-623048583D04}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{24E62850-B2E8-47CE-84F3-623048583D04}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{24E62850-B2E8-47CE-84F3-623048583D04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3ACAFCD-0499-446C-8749-403CABD0BC1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3ACAFCD-0499-446C-8749-403CABD0BC1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3ACAFCD-0499-446C-8749-403CABD0BC1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3ACAFCD-0499-446C-8749-403CABD0BC1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{324E1D09-D9D9-4ECE-B8CF-C049C245AB4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{324E1D09-D9D9-4ECE-B8CF-C049C245AB4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{324E1D09-D9D9-4ECE-B8CF-C049C245AB4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{324E1D09-D9D9-4ECE-B8CF-C049C245AB4B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
