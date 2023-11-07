@@ -1,7 +1,7 @@
 ﻿using Autofac;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using MuTian.Sky.Core.Extensions;
+using MuTian.Sky.Core;
 using MuTian.Sky.JWT.Interfaces;
 using MuTian.Sky.JWT.Extensions;
 using System;
@@ -24,8 +24,9 @@ namespace MuTian.Sky.JWT.Test
             IConfiguration configuration = cfgBuild.Build();
             ContainerBuilder containerBuilder = new ContainerBuilder();
             containerBuilder.RegisterInstance(configuration).As<IConfiguration>();
+            containerBuilder.RegisterModule<MuTianAutomaticInjectionModule>();
+            containerBuilder.RegisterModule<MuTianJWTModule>();
             service.AddSysJwt(configuration);
-            service.AddAutomaticInjectionModule(containerBuilder);
             IContainer container = containerBuilder.Build();
             IJwtManager jwtManager = container.Resolve<IJwtManager>();
             var token = jwtManager.CreateToken(new Models.ModelClaimValue<int>(10));
