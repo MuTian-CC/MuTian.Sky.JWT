@@ -2,7 +2,6 @@
 {
     public class ModelClaimValue<TKey>
     {
-
         public ModelClaimValue(TKey userId)
         {
             UserId = userId;

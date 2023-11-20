@@ -29,10 +29,7 @@ namespace MuTian.Sky.JWT.Extensions
                         OnChallenge = context =>
                         {
                             context.HandleResponse();
-                            //var res = "{\"Success\":true,\"Code\":401,\"Message\":\"无权限\",\"Data\":null}";
-                            //context.Response.ContentType = "application/json";
                             context.Response.StatusCode = StatusCodes.Status401Unauthorized;
-                            //context.Response.WriteAsync(res);
                             return Task.FromResult(0);
                         }
                     };
